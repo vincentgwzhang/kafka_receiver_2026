@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: kafka_receiver_2026
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+    consumer:
+      properties:
+        spring.json.trusted.packages: "*"
+      enable-auto-commit: false
+  main:
+    banner-mode: off
+
+server:
+  port: 48081
