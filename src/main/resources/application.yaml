@@ -4,6 +4,8 @@ spring:
 
   kafka:
     bootstrap-servers: localhost:9092
+    partition:
+      count: 5
 
     consumer:
       properties:
